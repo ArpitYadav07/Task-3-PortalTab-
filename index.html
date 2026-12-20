@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>PortalTab — Cross-Window Physics</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <canvas id="world" aria-label="Physics sandbox. Drag the ball to launch it."></canvas>
+  <div class="edge-glow left" id="leftGlow"></div>
+  <div class="edge-glow right" id="rightGlow"></div>
+
+  <header class="hud">
+    <a class="brand" href="#" aria-label="PortalTab"><span class="brand-icon">◈</span> PORTAL<span>TAB</span></a>
+    <div class="connection"><i id="connectionDot"></i><span id="connectionText">SEARCHING FOR PEER</span></div>
+    <div class="window-tag">WINDOW <b id="windowId">--------</b></div>
+  </header>
+
+  <aside class="side-panel">
+    <p class="eyebrow">SCRIPT WARS / TASK 03</p>
+    <h1>Two windows.<br><em>One world.</em></h1>
+    <p class="description">Put this page in two browser windows side-by-side. Watch the ball travel through the portal between them.</p>
+    <div class="divider"></div>
+    <div class="stat-row"><span>PEER</span><b id="peerName">Not connected</b></div>
+    <div class="stat-row"><span>PORTAL</span><b id="portalState">Inactive</b></div>
+    <div class="stat-row"><span>VELOCITY</span><b id="velocity">0.0 / 0.0</b></div>
+    <div class="stat-row"><span>FPS</span><b id="fps">—</b></div>
+    <div class="divider"></div>
+    <button id="resetButton" class="primary-button" type="button">↻ &nbsp; Reset / Spawn Ball</button>
+    <button id="launchButton" class="secondary-button" type="button">↗ &nbsp; Launch Ball</button>
+    <p class="hint">TIP — GRAB THE BALL AND FLICK IT TO SET ITS DIRECTION.</p>
+  </aside>
+
+  <div class="bottom-hint"><span class="pulse"></span> <span id="bottomStatus">LOCAL PHYSICS ACTIVE</span><span class="key">DRAG TO FLICK</span></div>
+  <div class="portal-label left-label" id="leftLabel">← LEFT PORTAL</div>
+  <div class="portal-label right-label" id="rightLabel">RIGHT PORTAL →</div>
+
+  <div class="setup-overlay" id="setupOverlay">
+    <div class="setup-card">
+      <div class="setup-symbol">◈</div>
+      <p class="eyebrow">PORTALTAB / MULTI-WINDOW MODE</p>
+      <h2>Open a second window.</h2>
+      <p>Keep this page open, then open the same URL in another browser window. Place the two windows side-by-side so their edges touch.</p>
+      <div class="setup-steps">
+        <div><b>01</b><span>Duplicate this tab into a new window.</span></div>
+        <div><b>02</b><span>Arrange the windows left and right.</span></div>
+        <div><b>03</b><span>Wait for the green portal indicators.</span></div>
+      </div>
+      <button id="dismissSetup" class="primary-button" type="button">Got it — let's play</button>
+      <label class="remember"><input type="checkbox" id="dontShowAgain"> Don't show this again on this window</label>
+    </div>
+  </div>
+  <script>
+    // The overlay is intentionally dismissible; app state is managed in app.js.
+  </script>
+</body>
+</html>
