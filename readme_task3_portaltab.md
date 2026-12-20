@@ -4,7 +4,7 @@ Script Wars 2026 — Task 03. A vanilla HTML/CSS/JavaScript physics sandbox wher
 
 ## Run it
 
-1. Extract the project folder.
+1. Clone the repository and open the project folder.
 2. Open a terminal in this folder and run:
    ```bash
    python -m http.server 8000
@@ -60,16 +60,6 @@ In `integrate(dt)`, after the ball position is updated, the code checks whether 
 - [ ] Use Reset / Spawn Ball if the windows are separated.
 - [ ] Resize either window and verify peer geometry updates.
 - [ ] Check both browser consoles for errors.
-
-## Screenshots / demo recording
-
-Capture real screenshots or a short recording from your own browser before submission. Recommended files:
-- `docs/two-windows-connected.png`
-- `docs/portal-handoff.png`
-- `docs/peer-disconnected.png`
-
-Do not add fake or placeholder screenshots. The clearest demo shows both windows at once, then a ball crossing from one window into the other.
-
 
 ## Additional reliability notes
 
